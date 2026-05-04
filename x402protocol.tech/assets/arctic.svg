@@ -1,0 +1,19 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 760'>
+<defs>
+  <linearGradient id='bg' x1='0' x2='1' y1='0' y2='1'>
+    <stop stop-color='#4f6c7e'/>
+    <stop offset='1' stop-color='#7893a3'/>
+  </linearGradient>
+</defs>
+<rect width='1200' height='760' fill='url(#bg)'/>
+<rect x='58' y='58' width='1084' height='644' rx='28' fill='#6f899a' opacity='.78' stroke='#d5e5ed' stroke-width='4'/>
+<path d='M0 642 L220 360 L390 610 L610 300 L770 570 L930 340 L1200 640 L1200 760 L0 760 Z' fill='#d4e4ed' opacity='.70'/>
+<path d='M0 680 L260 470 L460 650 L620 500 L790 668 L980 480 L1200 670 L1200 760 L0 760 Z' fill='#27485c' opacity='.45'/>
+<circle cx='900' cy='150' r='112' fill='#e8f4ff' opacity='.16'/>
+<circle cx='895' cy='153' r='70' fill='#f4fbff' opacity='.70'/>
+<text x='104' y='126' font-family='Arial Black, Impact, sans-serif' font-size='42' letter-spacing='6' fill='#f3fbff'>COLLECTION</text>
+<text x='104' y='178' font-family='Arial Black, Impact, sans-serif' font-size='42' letter-spacing='6' fill='#f3fbff'>ARTIC 402</text>
+<text x='104' y='250' font-family='Arial, sans-serif' font-size='24' font-weight='800' fill='#d9e9f0'>PROTOCOL VISUAL</text>
+<rect x='92' y='600' width='310' height='58' rx='29' fill='#e8f4ff'/>
+<text x='124' y='637' font-family='Arial, sans-serif' font-size='24' font-weight='900' fill='#203b4d'>x402 component</text>
+</svg>
